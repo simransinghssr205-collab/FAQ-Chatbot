@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI FAQ Assistant</title>
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="bg-glow blue"></div>
+<div class="bg-glow purple"></div>
+
+<div class="chat-container">
+
+    <div class="chat-header">
+        <div class="header-info">
+            <div class="bot-avatar">
+                <i class="fa-solid fa-robot AI-glow"></i>
+                <span class="pulse-dot"></span>
+            </div>
+            <div>
+                <h2>AI FAQ Assistant</h2>
+                <div class="status"><span class="status-dot"></span> Online</div>
+            </div>
+        </div>
+        <div class="header-actions">
+            <i class="fa-solid fa-wand-magic-sparkles magic-icon"></i>
+        </div>
+    </div>
+
+    <div class="chat-box" id="chat-box">
+        <div class="message bot">
+            <div class="avatar-mini"><i class="fa-solid fa-robot"></i></div>
+            <div class="bubble">
+                Hello 👋 Ask me anything about CodeAlpha.
+            </div>
+        </div>
+    </div>
+
+    <div class="chat-input">
+        <div class="input-wrapper">
+            <input 
+                type="text" 
+                id="user-input" 
+                placeholder="Type your question here..."
+                autocomplete="off">
+            <button onclick="sendMessage()" aria-label="Send Message">
+                <i class="fa-solid fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
